@@ -1,0 +1,153 @@
+{
+  "endpoints": {
+    "2017": {
+      "all": {
+        "n": 10569,
+        "median_gap_pct": "9.3"
+      },
+      "matched": {
+        "n": 7403,
+        "median_gap_pct": "10"
+      },
+      "only": {
+        "n": 3166,
+        "median_gap_pct": "7.6"
+      }
+    },
+    "2025": {
+      "all": {
+        "n": 11209,
+        "median_gap_pct": "8"
+      },
+      "matched": {
+        "n": 7403,
+        "median_gap_pct": "7.1"
+      },
+      "only": {
+        "n": 3806,
+        "median_gap_pct": "10.115"
+      }
+    }
+  },
+  "paired": {
+    "matched": {
+      "n": 7403,
+      "median_change_pp": "-2",
+      "median_abs_change_pp": "-2",
+      "lower_signed": 4402,
+      "same_signed": 274,
+      "higher_signed": 2727,
+      "closer_to_zero": 4519,
+      "same_distance": 280,
+      "farther_from_zero": 2604,
+      "baseline_positive": 5838,
+      "positive_to_nonpositive": 789
+    },
+    "screened": {
+      "n": 6992,
+      "median_change_pp": "-2",
+      "median_abs_change_pp": "-2",
+      "lower_signed": 4184,
+      "same_signed": 252,
+      "higher_signed": 2556,
+      "closer_to_zero": 4298,
+      "same_distance": 258,
+      "farther_from_zero": 2436,
+      "baseline_positive": 5546,
+      "positive_to_nonpositive": 750
+    },
+    "by_baseline_size": {
+      "Less than 250": {
+        "n": 96,
+        "median_change_pp": "-3.61",
+        "median_abs_change_pp": "-3.67",
+        "lower_signed": 53,
+        "same_signed": 4,
+        "higher_signed": 39,
+        "closer_to_zero": 60,
+        "same_distance": 4,
+        "farther_from_zero": 32,
+        "baseline_positive": 72,
+        "positive_to_nonpositive": 11
+      },
+      "250 to 499": {
+        "n": 3000,
+        "median_change_pp": "-2",
+        "median_abs_change_pp": "-2",
+        "lower_signed": 1712,
+        "same_signed": 122,
+        "higher_signed": 1166,
+        "closer_to_zero": 1748,
+        "same_distance": 125,
+        "farther_from_zero": 1127,
+        "baseline_positive": 2338,
+        "positive_to_nonpositive": 332
+      },
+      "500 to 999": {
+        "n": 1953,
+        "median_change_pp": "-1.8",
+        "median_abs_change_pp": "-1.9",
+        "lower_signed": 1159,
+        "same_signed": 78,
+        "higher_signed": 716,
+        "closer_to_zero": 1194,
+        "same_distance": 80,
+        "farther_from_zero": 679,
+        "baseline_positive": 1516,
+        "positive_to_nonpositive": 210
+      },
+      "1,000 to 4,999": {
+        "n": 1772,
+        "median_change_pp": "-2",
+        "median_abs_change_pp": "-2",
+        "lower_signed": 1098,
+        "same_signed": 48,
+        "higher_signed": 626,
+        "closer_to_zero": 1139,
+        "same_distance": 49,
+        "farther_from_zero": 584,
+        "baseline_positive": 1434,
+        "positive_to_nonpositive": 192
+      },
+      "5,000 to 19,999": {
+        "n": 379,
+        "median_change_pp": "-2.4",
+        "median_abs_change_pp": "-2.3",
+        "lower_signed": 262,
+        "same_signed": 9,
+        "higher_signed": 108,
+        "closer_to_zero": 261,
+        "same_distance": 9,
+        "farther_from_zero": 109,
+        "baseline_positive": 324,
+        "positive_to_nonpositive": 30
+      },
+      "20,000 or more": {
+        "n": 57,
+        "median_change_pp": "-2",
+        "median_abs_change_pp": "-1.99",
+        "lower_signed": 38,
+        "same_signed": 4,
+        "higher_signed": 15,
+        "closer_to_zero": 38,
+        "same_distance": 4,
+        "farther_from_zero": 15,
+        "baseline_positive": 47,
+        "positive_to_nonpositive": 5
+      },
+      "Not Provided": {
+        "n": 146,
+        "median_change_pp": "-0.6",
+        "median_abs_change_pp": "-0.6",
+        "lower_signed": 80,
+        "same_signed": 9,
+        "higher_signed": 57,
+        "closer_to_zero": 79,
+        "same_distance": 9,
+        "farther_from_zero": 58,
+        "baseline_positive": 107,
+        "positive_to_nonpositive": 9
+      }
+    }
+  }
+}

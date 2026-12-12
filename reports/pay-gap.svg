@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 542" role="img" aria-labelledby="title desc">
+<title id="title">Reported hourly gender pay gaps, UK reporting service</title>
+<desc id="desc">Comparison of median employer gaps in 2017/18 and 2025/26, with the share of matched employers whose gaps moved closer to or farther from zero. An accessible table is in the README.</desc>
+<rect width="860" height="542" rx="16" fill="#f3f6fb"/>
+<g font-family="system-ui, Segoe UI, sans-serif">
+<text x="27" y="37" fill="#006b60" font-size="12" font-weight="700" text-anchor="start">UK GENDER PAY GAP SERVICE  /  EMPLOYER REPORTS</text>
+<text x="27" y="73" fill="#14213a" font-size="29" font-weight="700" text-anchor="start">Did the gap narrow for the same employers?</text>
+<text x="28" y="101" fill="#495a70" font-size="16" font-weight="400" text-anchor="start">Median reported hourly gap (%)  |  Positive = lower median hourly pay for women</text>
+<rect x="24" y="119" width="812" height="242" rx="10" fill="white"/>
+<line x1="243.00" x2="243.00" y1="177" y2="328" stroke="#dbe3ee"/>
+<text x="243.00" y="348" fill="#495a70" font-size="12" font-weight="400" text-anchor="middle">0%</text>
+<line x1="334.83" x2="334.83" y1="177" y2="328" stroke="#dbe3ee"/>
+<text x="334.83" y="348" fill="#495a70" font-size="12" font-weight="400" text-anchor="middle">2%</text>
+<line x1="426.67" x2="426.67" y1="177" y2="328" stroke="#dbe3ee"/>
+<text x="426.67" y="348" fill="#495a70" font-size="12" font-weight="400" text-anchor="middle">4%</text>
+<line x1="518.50" x2="518.50" y1="177" y2="328" stroke="#dbe3ee"/>
+<text x="518.50" y="348" fill="#495a70" font-size="12" font-weight="400" text-anchor="middle">6%</text>
+<line x1="610.33" x2="610.33" y1="177" y2="328" stroke="#dbe3ee"/>
+<text x="610.33" y="348" fill="#495a70" font-size="12" font-weight="400" text-anchor="middle">8%</text>
+<line x1="702.17" x2="702.17" y1="177" y2="328" stroke="#dbe3ee"/>
+<text x="702.17" y="348" fill="#495a70" font-size="12" font-weight="400" text-anchor="middle">10%</text>
+<line x1="794.00" x2="794.00" y1="177" y2="328" stroke="#dbe3ee"/>
+<text x="794.00" y="348" fill="#495a70" font-size="12" font-weight="400" text-anchor="middle">12%</text>
+<circle cx="560" cy="143" r="5" fill="#334ca2"/>
+<text x="571" y="148" fill="#14213a" font-size="13" font-weight="600" text-anchor="start">2017/18</text>
+<circle cx="688" cy="143" r="5" fill="#006b60"/>
+<text x="699" y="148" fill="#14213a" font-size="13" font-weight="600" text-anchor="start">2025/26</text>
+<text x="45" y="200" fill="#263449" font-size="15" font-weight="600" text-anchor="start">All reports</text>
+<line x1="670.02" x2="610.33" y1="192" y2="198" stroke="#8c9ab4" stroke-width="2"/>
+<circle cx="670.02" cy="192" r="5" fill="#334ca2"/>
+<text x="670.02" y="183" fill="#334ca2" font-size="13" font-weight="700" text-anchor="middle">9.3%</text>
+<circle cx="610.33" cy="198" r="5" fill="#006b60"/>
+<text x="610.33" y="215" fill="#006b60" font-size="13" font-weight="700" text-anchor="middle">8%</text>
+<text x="45" y="258" fill="#263449" font-size="15" font-weight="600" text-anchor="start">Matched employers</text>
+<line x1="702.17" x2="569.01" y1="250" y2="256" stroke="#8c9ab4" stroke-width="2"/>
+<circle cx="702.17" cy="250" r="5" fill="#334ca2"/>
+<text x="702.17" y="241" fill="#334ca2" font-size="13" font-weight="700" text-anchor="middle">10%</text>
+<circle cx="569.01" cy="256" r="5" fill="#006b60"/>
+<text x="569.01" y="273" fill="#006b60" font-size="13" font-weight="700" text-anchor="middle">7.1%</text>
+<text x="45" y="316" fill="#263449" font-size="15" font-weight="600" text-anchor="start">Only in that year</text>
+<line x1="591.97" x2="707.45" y1="308" y2="314" stroke="#8c9ab4" stroke-width="2"/>
+<circle cx="591.97" cy="308" r="5" fill="#334ca2"/>
+<text x="591.97" y="299" fill="#334ca2" font-size="13" font-weight="700" text-anchor="middle">7.6%</text>
+<circle cx="707.45" cy="314" r="5" fill="#006b60"/>
+<text x="707.45" y="331" fill="#006b60" font-size="13" font-weight="700" text-anchor="middle">10.12%</text>
+<rect x="24" y="379" width="812" height="127" rx="10" fill="white"/>
+<text x="45" y="410" fill="#14213a" font-size="16" font-weight="700" text-anchor="start">Movement toward or away from zero  |  7,403 matched employers</text>
+<rect x="45.000" y="428" width="467.588" height="19" fill="#006b60"/>
+<rect x="45" y="467" width="10" height="10" rx="2" fill="#006b60"/>
+<text x="62" y="477" fill="#14213a" font-size="15" font-weight="600" text-anchor="start">Closer: 61.0%</text>
+<rect x="512.588" y="428" width="28.972" height="19" fill="#697a90"/>
+<rect x="307" y="467" width="10" height="10" rx="2" fill="#697a90"/>
+<text x="324" y="477" fill="#14213a" font-size="15" font-weight="600" text-anchor="start">Same distance: 3.8%</text>
+<rect x="541.560" y="428" width="269.440" height="19" fill="#a44c1b"/>
+<rect x="587" y="467" width="10" height="10" rx="2" fill="#a44c1b"/>
+<text x="604" y="477" fill="#14213a" font-size="15" font-weight="600" text-anchor="start">Farther: 35.2%</text>
+<text x="28" y="529" fill="#495a70" font-size="12" font-weight="400" text-anchor="start">One report = one vote. The unmatched groups are different rosters.</text>
+</g>
+</svg>

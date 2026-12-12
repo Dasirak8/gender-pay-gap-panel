@@ -1,0 +1,21 @@
+{
+  "retrieved_utc": "2026-12-12",
+  "publisher": "GOV.UK Gender Pay Gap Service",
+  "scope": "EmployerId, DiffMedianHourlyPercent normalized to integer billionths of a percent, EmployerSize; sorted by numeric employer ID",
+  "years": [
+    {
+      "year": 2017,
+      "url": "https://gender-pay-gap.service.gov.uk/viewing/download-data/2017",
+      "rows": 10569,
+      "scoped_sha256": "26928abd52fd5ce4681ab60952f25708211e05d8b5abaa6b7a8b2ee717b03f31",
+      "observed_file_sha256": "e721a5fd66ae11aee6d875adb7b0c92e542dd37ef9565f6a86d953cbaadb1abb"
+    },
+    {
+      "year": 2025,
+      "url": "https://gender-pay-gap.service.gov.uk/viewing/download-data/2025",
+      "rows": 11209,
+      "scoped_sha256": "a0dfac69f3bcb505a5b4d19d90d2f24064eef2ee1818298ca75c35508ac43acd",
+      "observed_file_sha256": "de80fbd28b00b0893292b58cfb01a035e38f38d02488527989e8c3a5e49415bd"
+    }
+  ]
+}
